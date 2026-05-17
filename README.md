@@ -6,7 +6,7 @@ A professional, web-based rule-based AI chatbot built using pure `if-elif-else` 
 
 Designed as the first milestone in the DecodeLabs AI Engineering pathway, it proves mastery over control flow, state management, and basic conversational AI concepts.
 
-## ✅ Key Requirements (PDF Aligned)
+## ✅ Key Requirements
 - ✅ Handles greetings & exit commands gracefully
 - ✅ Strict `if-elif-else` logic for all responses
 - ✅ Runs in a continuous interactive loop
